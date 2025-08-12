@@ -10,7 +10,7 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@xpla-games/xpla-social-auth-sdk": "^0.1.1",
+    "@xpla-games/xpla-social-auth-sdk": "^0.1.2",
     "@xpla/wallet-provider": "^1.7.2",
     "@xpla/xpla.js": "^1.7.0",
     "react": "^19.1.1",

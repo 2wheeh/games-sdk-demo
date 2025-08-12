@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       '@xpla-games/xpla-social-auth-sdk':
-        specifier: ^0.1.1
-        version: 0.1.1(@tanstack/react-query@5.84.2(react@19.1.1))(@types/react-dom@19.1.7(@types/react@19.1.9))(@types/react@19.1.9)(@xpla/wallet-controller@1.7.2(bufferutil@4.0.9)(utf-8-validate@6.0.5))(@xpla/wallet-provider@1.7.2(bufferutil@4.0.9)(react@19.1.1)(utf-8-validate@6.0.5))(@xpla/xpla.js@1.7.0)(framer-motion@11.18.2(@emotion/is-prop-valid@1.3.1)(react-dom@19.1.1(react@19.1.1))(react@19.1.1))(react-dom@19.1.1(react@19.1.1))(react@19.1.1)
+        specifier: ^0.1.2
+        version: 0.1.2(@tanstack/react-query@5.84.2(react@19.1.1))(@types/react-dom@19.1.7(@types/react@19.1.9))(@types/react@19.1.9)(@xpla/wallet-controller@1.7.2(bufferutil@4.0.9)(utf-8-validate@6.0.5))(@xpla/wallet-provider@1.7.2(bufferutil@4.0.9)(react@19.1.1)(utf-8-validate@6.0.5))(@xpla/xpla.js@1.7.0)(framer-motion@11.18.2(@emotion/is-prop-valid@1.3.1)(react-dom@19.1.1(react@19.1.1))(react@19.1.1))(react-dom@19.1.1(react@19.1.1))(react@19.1.1)
       '@xpla/wallet-provider':
         specifier: ^1.7.2
         version: 1.7.2(bufferutil@4.0.9)(react@19.1.1)(utf-8-validate@6.0.5)
@@ -1183,16 +1183,16 @@ packages:
       react: ^16.8.0 || ^17 || ^18 || ^19
       react-dom: ^16.8.0 || ^17 || ^18 || ^19
 
-  '@xpla-games/xpla-social-auth-sdk@0.1.1':
-    resolution: {integrity: sha512-NbHeUG6f2Mwljddw/iD5jUVtYFfMVU8bzpKRIDrWTWNMXkAXC4SvspbaXmupldd7Vma8gbYVIZKcIlFJ7+HRcg==}
+  '@xpla-games/xpla-social-auth-sdk@0.1.2':
+    resolution: {integrity: sha512-xp5zabtvzIMAqMgHbrcz0rk6JdsThTgTM+eZ17k7O6DKCTeuw6p/uV6j01DZe7k6mO6sQpEcyc79mLMNNBeWLw==}
     peerDependencies:
       '@tanstack/react-query': ^5
       '@xpla/wallet-provider': ^1.5.1
       react: ^16.8.0 || ^17 || ^18 || ^19
       react-dom: ^16.8.0 || ^17 || ^18 || ^19
 
-  '@xpla-games/xpla-wallet-provider-aegis@0.0.2':
-    resolution: {integrity: sha512-TxpMQhOnDM7UPlZ94BxeZC+fecX4U1+CUuT/RvPrhQ78KNNSwLan4xytZebrNI1fc1SSViJuqVk2GaMrcCSGFQ==}
+  '@xpla-games/xpla-wallet-provider-aegis@0.0.3':
+    resolution: {integrity: sha512-lFQAodIWBqz/iXm4zULJB/Y6gSwhewpzTSXo2pNuAi5476bCYuwt+n2GByzhRF2vhq8Q8+6NjWwG6lyu6MWcvw==}
     peerDependencies:
       '@xpla/wallet-controller': ^1.5.2
       '@xpla/xpla.js': ^1.5.1
@@ -3836,14 +3836,14 @@ snapshots:
       - '@types/react'
       - '@types/react-dom'
 
-  '@xpla-games/xpla-social-auth-sdk@0.1.1(@tanstack/react-query@5.84.2(react@19.1.1))(@types/react-dom@19.1.7(@types/react@19.1.9))(@types/react@19.1.9)(@xpla/wallet-controller@1.7.2(bufferutil@4.0.9)(utf-8-validate@6.0.5))(@xpla/wallet-provider@1.7.2(bufferutil@4.0.9)(react@19.1.1)(utf-8-validate@6.0.5))(@xpla/xpla.js@1.7.0)(framer-motion@11.18.2(@emotion/is-prop-valid@1.3.1)(react-dom@19.1.1(react@19.1.1))(react@19.1.1))(react-dom@19.1.1(react@19.1.1))(react@19.1.1)':
+  '@xpla-games/xpla-social-auth-sdk@0.1.2(@tanstack/react-query@5.84.2(react@19.1.1))(@types/react-dom@19.1.7(@types/react@19.1.9))(@types/react@19.1.9)(@xpla/wallet-controller@1.7.2(bufferutil@4.0.9)(utf-8-validate@6.0.5))(@xpla/wallet-provider@1.7.2(bufferutil@4.0.9)(react@19.1.1)(utf-8-validate@6.0.5))(@xpla/xpla.js@1.7.0)(framer-motion@11.18.2(@emotion/is-prop-valid@1.3.1)(react-dom@19.1.1(react@19.1.1))(react@19.1.1))(react-dom@19.1.1(react@19.1.1))(react@19.1.1)':
     dependencies:
       '@emotion/react': 11.14.0(@types/react@19.1.9)(react@19.1.1)
       '@emotion/styled': 11.14.1(@emotion/react@11.14.0(@types/react@19.1.9)(react@19.1.1))(@types/react@19.1.9)(react@19.1.1)
       '@radix-ui/react-dialog': 1.1.14(@types/react-dom@19.1.7(@types/react@19.1.9))(@types/react@19.1.9)(react-dom@19.1.1(react@19.1.1))(react@19.1.1)
       '@tanstack/react-query': 5.84.2(react@19.1.1)
       '@xpla-games/ui': 0.8.1(@emotion/react@11.14.0(@types/react@19.1.9)(react@19.1.1))(@emotion/styled@11.14.1(@emotion/react@11.14.0(@types/react@19.1.9)(react@19.1.1))(@types/react@19.1.9)(react@19.1.1))(@tanstack/react-query@5.84.2(react@19.1.1))(@types/react-dom@19.1.7(@types/react@19.1.9))(@types/react@19.1.9)(framer-motion@11.18.2(@emotion/is-prop-valid@1.3.1)(react-dom@19.1.1(react@19.1.1))(react@19.1.1))(react-dom@19.1.1(react@19.1.1))(react@19.1.1)
-      '@xpla-games/xpla-wallet-provider-aegis': 0.0.2(@xpla/wallet-controller@1.7.2(bufferutil@4.0.9)(utf-8-validate@6.0.5))(@xpla/xpla.js@1.7.0)(react-dom@19.1.1(react@19.1.1))(react@19.1.1)
+      '@xpla-games/xpla-wallet-provider-aegis': 0.0.3(@xpla/wallet-controller@1.7.2(bufferutil@4.0.9)(utf-8-validate@6.0.5))(@xpla/xpla.js@1.7.0)(react-dom@19.1.1(react@19.1.1))(react@19.1.1)
       '@xpla/wallet-provider': 1.7.2(bufferutil@4.0.9)(react@19.1.1)(utf-8-validate@6.0.5)
       polished: 4.3.1
       react: 19.1.1
@@ -3857,7 +3857,7 @@ snapshots:
       - framer-motion
       - supports-color
 
-  '@xpla-games/xpla-wallet-provider-aegis@0.0.2(@xpla/wallet-controller@1.7.2(bufferutil@4.0.9)(utf-8-validate@6.0.5))(@xpla/xpla.js@1.7.0)(react-dom@19.1.1(react@19.1.1))(react@19.1.1)':
+  '@xpla-games/xpla-wallet-provider-aegis@0.0.3(@xpla/wallet-controller@1.7.2(bufferutil@4.0.9)(utf-8-validate@6.0.5))(@xpla/xpla.js@1.7.0)(react-dom@19.1.1(react@19.1.1))(react@19.1.1)':
     dependencies:
       '@delight-labs/aegis-js': 0.4.2
       '@ethersproject/bytes': 5.8.0
